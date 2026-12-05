@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1020" />
+  <meta name="description" content="One hub for 50 AI websites, free image tools, PDF compressors and legal movie platforms." />
+  <title>AI Access Hub — AI, Image, PDF & Movies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="AI Access Hub home"><span class="brand-mark">✦</span><span>AI<span class="brand-accent"> ACCESS</span> HUB</span></a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="#tools">AI tools</a><a href="#images">Images</a><a href="#pdf">PDF tools</a><a href="#movies">Movies</a>
+    </nav>
+    <div class="user-area">
+      <span id="welcomeName" class="welcome-name">Welcome</span>
+      <button class="ghost-btn" id="editProfileBtn" type="button">My profile</button>
+      <button class="ghost-btn" id="ownerBtn" type="button">Owner access</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> YOUR ALL-IN-ONE DIGITAL TOOLBOX</div>
+        <h1>Everything useful.<br><span class="gradient-text">One simple hub.</span></h1>
+        <p>Explore 50 AI websites, edit and compress images, shrink PDFs, and find official movie platforms — all from one page.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#tools">Explore AI tools <span>↗</span></a><a class="secondary-btn" href="#movies">Movie platforms</a></div>
+        <div class="hero-note"><span>✓</span> No payment is collected by this hub <span class="note-sep">·</span> External sites have their own terms</div>
+      </div>
+      <div class="hero-art" aria-label="Abstract AI hub illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="core-card"><div class="core-icon">✦</div><strong>AI HUB</strong><span>50+ possibilities</span></div>
+        <div class="float-card float-chat"><span class="float-icon">◈</span><div><b>AI chat</b><small>Ask anything</small></div></div>
+        <div class="float-card float-image"><span class="float-icon pink">▧</span><div><b>Image tools</b><small>Edit & create</small></div></div>
+        <div class="float-card float-pdf"><span class="float-icon green">▤</span><div><b>PDF tools</b><small>Compress files</small></div></div>
+      </div>
+    </section>
+
+    <section class="stats wrap">
+      <div><strong>50</strong><span>AI websites</span></div><div><strong>12</strong><span>Image tools</span></div><div><strong>10</strong><span>PDF tools</span></div><div><strong>20</strong><span>Movie platforms</span></div>
+    </section>
+
+    <section class="section wrap" id="tools">
+      <div class="section-heading"><div><div class="eyebrow">01 / ARTIFICIAL INTELLIGENCE</div><h2>50 AI websites</h2><p>Chat, research, writing, images, video, audio and coding tools.</p></div><span class="count-pill">50 tools</span></div>
+      <div class="featured-row" id="featuredAI"></div>
+      <div class="toolbar"><label class="search-box"><span>⌕</span><input id="aiSearch" type="search" placeholder="Search AI tools..." autocomplete="off" /></label><div class="filter-row" id="aiFilters"><button class="filter-chip active" data-filter="All">All</button><button class="filter-chip" data-filter="Chat">Chat</button><button class="filter-chip" data-filter="Research">Research</button><button class="filter-chip" data-filter="Writing">Writing</button><button class="filter-chip" data-filter="Image & design">Image & design</button><button class="filter-chip" data-filter="Video">Video</button><button class="filter-chip" data-filter="Audio">Audio</button><button class="filter-chip" data-filter="Coding">Coding</button></div></div>
+      <div class="tool-grid" id="aiGrid"></div>
+      <p class="fineprint">Free access varies. Some providers require an account, offer limited credits, show usage caps, or restrict features by country. This hub does not bypass provider sign-in or payment rules.</p>
+    </section>
+
+    <section class="section wrap" id="images">
+      <div class="section-heading"><div><div class="eyebrow">02 / PHOTOS & GRAPHICS</div><h2>Free image tools</h2><p>Edit, resize, convert, remove backgrounds and compress images.</p></div><span class="count-pill">12 tools</span></div>
+      <div class="tool-grid compact-grid" id="imageGrid"></div>
+      <div class="notice-row"><span class="notice-icon">ⓘ</span><p>Privacy tip: avoid uploading identity cards, bank documents, private photos or confidential images to online tools unless you trust the provider and understand its privacy policy.</p></div>
+    </section>
+
+    <section class="section wrap" id="pdf">
+      <div class="section-heading"><div><div class="eyebrow">03 / DOCUMENT WORKSPACE</div><h2>PDF compressors</h2><p>Reduce PDF size and use other common PDF utilities.</p></div><span class="count-pill">10 tools</span></div>
+      <div class="tool-grid compact-grid" id="pdfGrid"></div>
+      <div class="notice-row"><span class="notice-icon">ⓘ</span><p>Do not upload Aadhaar, PAN, bank statements, medical reports or other sensitive documents to a third-party PDF website unless you have checked its security and deletion policy.</p></div>
+    </section>
+
+    <section class="section wrap" id="movies">
+      <div class="section-heading"><div><div class="eyebrow">04 / WATCH LEGALLY</div><h2>20 movie & OTT websites</h2><p>Official streaming services and movie platforms, including Telugu and regional options.</p></div><span class="count-pill">20 links</span></div>
+      <div class="movie-callout"><span class="movie-symbol">▶</span><div><strong>Legal movie destinations</strong><p>These are official services, not piracy download sites. Some titles are free or ad-supported; other titles require a subscription, rental or purchase.</p></div></div>
+      <label class="search-box movie-search"><span>⌕</span><input id="movieSearch" type="search" placeholder="Search movie platforms or languages..." autocomplete="off" /></label>
+      <div class="tool-grid" id="movieGrid"></div>
+      <p class="fineprint">Content catalogues, prices and playback availability can change by country and title. Follow each service's terms and use its official app or website.</p>
+    </section>
+
+    <section class="bottom-cta wrap"><div><div class="eyebrow">BUILT FOR EVERYDAY USE</div><h2>One bookmark. Many useful tools.</h2><p>Save this page in your browser favourites so your favourite tools are easy to find.</p></div><a class="primary-btn" href="#home">Back to top ↑</a></section>
+  </main>
+
+  <footer class="footer wrap"><div class="brand"><span class="brand-mark">✦</span><span>AI<span class="brand-accent"> ACCESS</span> HUB</span></div><p>Independent directory. Not affiliated with the listed providers.</p><div class="footer-links"><button id="footerOwnerBtn" type="button">Owner dashboard</button><a href="#home">Back to top ↑</a></div><small>© <span id="year"></span> AI Access Hub</small></footer>
+
+  <!-- First-visit profile dialog -->
+  <div class="modal-backdrop" id="profileModal" aria-hidden="true">
+    <section class="modal profile-modal" role="dialog" aria-modal="true" aria-labelledby="profileTitle">
+      <div class="modal-symbol">✦</div><div class="eyebrow">WELCOME TO THE HUB</div><h2 id="profileTitle">Let's set up your profile</h2><p class="modal-subtitle">Enter your name and choose an option to continue.</p>
+      <form id="profileForm">
+        <label class="field-label" for="profileName">Your name</label><input class="field-input" id="profileName" name="name" type="text" maxlength="80" placeholder="Enter your name" required autocomplete="name" />
+        <label class="field-label" for="profileGender">Gender</label><select class="field-input" id="profileGender" name="gender" required><option value="" disabled selected>Select an option</option><option value="Male">Male</option><option value="Female">Female</option><option value="Prefer not to say">Prefer not to say</option></select>
+        <label class="consent-line"><input type="checkbox" id="profileConsent" required /><span id="profileConsentCopy">I understand my name and selection are stored only in this browser in preview mode.</span></label>
+        <button class="primary-btn full-btn" type="submit">Continue to website <span>→</span></button>
+        <p class="privacy-note" id="profilePrivacyNote">Your details are not verified as legal identity. Registration is a simple profile, not a secure password-based account.</p>
+        <p class="form-message" id="profileMessage" role="status"></p>
+      </form>
+    </section>
+  </div>
+
+  <!-- Owner sign-in dialog -->
+  <div class="modal-backdrop" id="ownerModal" aria-hidden="true">
+    <section class="modal owner-modal" role="dialog" aria-modal="true" aria-labelledby="ownerTitle">
+      <button class="close-btn" id="closeOwnerBtn" type="button" aria-label="Close">×</button>
+      <div class="eyebrow">PRIVATE AREA</div><h2 id="ownerTitle">Owner dashboard</h2><p class="modal-subtitle">Sign in with the owner account configured in Supabase. Only the authorised owner can read the global registration list.</p>
+      <form id="ownerLoginForm" class="owner-login-form">
+        <label class="field-label" for="ownerEmail">Owner email</label><input class="field-input" id="ownerEmail" type="email" autocomplete="username" placeholder="owner@example.com" required />
+        <label class="field-label" for="ownerPassword">Password</label><input class="field-input" id="ownerPassword" type="password" autocomplete="current-password" placeholder="Owner password" required />
+        <button class="primary-btn full-btn" type="submit">Sign in securely <span>→</span></button>
+      </form>
+      <div id="ownerDashboard" class="owner-dashboard" hidden>
+        <div class="owner-toolbar"><div><strong>Registered visitors</strong><span id="visitorCount">0 records</span></div><div><button id="exportCsvBtn" class="secondary-btn small-btn" type="button">Export CSV</button><button id="ownerLogoutBtn" class="ghost-btn" type="button">Sign out</button></div></div>
+        <div class="table-wrap"><table><thead><tr><th>Name</th><th>Gender</th><th>Registered</th></tr></thead><tbody id="visitorRows"></tbody></table></div>
+        <p class="privacy-note">Only registration details intentionally submitted to this website are shown. Protect the owner password and restrict dashboard access.</p>
+      </div>
+      <p class="form-message" id="ownerMessage" role="status"></p>
+      <p class="setup-hint" id="ownerSetupHint">Owner-wide access is not active yet. Connect a Supabase project using the included setup SQL and config.js file. Without that backend, profiles remain on each visitor's own browser and cannot be seen by the owner.</p>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
